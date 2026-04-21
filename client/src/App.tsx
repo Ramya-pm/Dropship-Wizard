@@ -8,6 +8,7 @@ import { Loader2 } from "lucide-react";
 
 import NotFound from "@/pages/not-found";
 import Landing from "@/pages/Landing";
+import Login from "@/pages/Login";
 import Home from "@/pages/Home";
 import ProductDetail from "@/pages/ProductDetail";
 import Cart from "@/pages/Cart";
@@ -49,6 +50,7 @@ function Router() {
         {isAuthenticated ? <Home /> : <Landing />}
       </Route>
       
+      <Route path="/login" component={Login} />
       <Route path="/product/:id" component={ProductDetail} />
       
       {/* Protected Routes */}
